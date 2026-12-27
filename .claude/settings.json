@@ -2,6 +2,7 @@
     "permissions": {
         "allow": [
             "Skill(investing-dot-com-crawling)",
+            "Skill(naver-land-news-crawling)",
             "Skill(instagram-contents-publish)",
             "Bash(mv:*)",
             "Bash(rmdir:*)",

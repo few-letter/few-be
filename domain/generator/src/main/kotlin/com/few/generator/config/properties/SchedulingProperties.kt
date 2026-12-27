@@ -17,6 +17,7 @@ data class SchedulingProperties(
     var economicAnalysis: Task = Task(),
     var hotNews: Task = Task(),
     var reels: Task = Task(),
+    var realEstateNews: Task = Task(),
 ) {
     data class Task(
         var enabled: Boolean = false,
