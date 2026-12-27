@@ -91,9 +91,9 @@ scheduling:
         cron: "0 0 3 * * *"
     real-estate-news:
         enabled: true
-        cron: "0 0 5 * * *"
+        cron: "0 0 9,11,15,19 * * *"
     reels:
-        enabled: true
+        enabled: false
         cron: "0 0 7,12,17 * * *"
 
 urls:
