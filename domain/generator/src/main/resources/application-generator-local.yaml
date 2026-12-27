@@ -96,7 +96,7 @@ scheduling:
         cron: "0 0 9,19 * * *"
     reels:
         enabled: true
-        cron: "0 0 7,12,17,22 * * *"
+        cron: "0 0 7,12,17 * * *"
 
 urls:
     webhook:
