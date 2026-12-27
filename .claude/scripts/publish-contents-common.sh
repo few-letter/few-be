@@ -117,6 +117,14 @@ case "${CONTENTS_TYPE}" in
 - instagram-contents-publish skill에서 mysql 조회 시 추가 조건: contents_type = ${CONTENTS_TYPE}
 - 해당 contents_type은 skill 명세 파일의 '{프롬프트에서 제안한 값}' 부분에 추가 쿼리 조건으로 들어가야 함"
     ;;
+  7)
+    PROMPT="naver-land-news-crawling skill로 네이버페이 부동산 뉴스를 크롤링하고, 이어서 instagram-contents-publish skill로 인스타그램에 신규 카드뉴스 컨텐츠 발행해줘.
+
+<필수 참고사항>
+- contentsType = ${CONTENTS_TYPE}
+- instagram-contents-publish skill에서 mysql 조회 시 추가 조건: contents_type = ${CONTENTS_TYPE}
+- 해당 contents_type은 skill 명세 파일의 '{프롬프트에서 제안한 값}' 부분에 추가 쿼리 조건으로 들어가야 함"
+    ;;
   *)
     fail 1 "알 수 없는 CONTENTS_TYPE=${CONTENTS_TYPE}"
     ;;

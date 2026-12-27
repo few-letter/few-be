@@ -67,6 +67,12 @@ class SchedulingController(
         triggerContentsPublishSkillsUseCase.executeAsync(ContentsType.INVESTINGCOM_HOT_NEWS)
     }
 
+    @Scheduled(cron = "\${scheduling.real-estate-news.cron:-}", zone = "Asia/Seoul")
+    fun triggerRealEstateNewsPublish() {
+        if (isDisabled("real-estate-news", schedulingProperties.realEstateNews.enabled)) return
+        triggerContentsPublishSkillsUseCase.executeAsync(ContentsType.NAVER_LAND_REAL_ESTATE_NEWS)
+    }
+
     @Scheduled(cron = "\${scheduling.reels.cron:-}", zone = "Asia/Seoul")
     fun triggerReelsUpload() {
         if (isDisabled("reels", schedulingProperties.reels.enabled)) return

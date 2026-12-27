@@ -86,14 +86,17 @@ scheduling:
         enabled: true
         cron: "0 0 0 * * *"
     economic-analysis:
-        enabled: true
+        enabled: false
         cron: "0 0 9,19 * * *"
     hot-news:
-        enabled: true
+        enabled: false
         cron: "0 0 5,14 * * *"
+    real-estate-news:
+        enabled: true
+        cron: "0 0 9,19 * * *"
     reels:
         enabled: true
-        cron: "0 0 7,12,17,22 * * *"
+        cron: "0 0 7,12,17 * * *"
 
 urls:
     webhook:

@@ -13,6 +13,7 @@ enum class ContentsType(
     INVESTINGCOM_ECONOMIC_ANALYSIS(4, "economic-analysis"),
     INVESTINGCOM_HOT_NEWS(5, "hot-news"),
     REELS(6, "reels"),
+    NAVER_LAND_REAL_ESTATE_NEWS(7, "real-estate-news"),
 
     ;
 

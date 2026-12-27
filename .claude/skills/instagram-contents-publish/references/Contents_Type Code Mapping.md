@@ -6,3 +6,4 @@ Contents_Type_Code_Mapping.md
 - 4: "economic-analysis" (Investing.com 경제 분석)
 - 5: "hot-news" (Investing.com 인기 뉴스)
 - 6: "reels" (머니스토리 릴스, run-instagram-reels-uploader.sh 로 별도 실행)
+- 7: "real-estate-news" (네이버페이 부동산 뉴스)
